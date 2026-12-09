@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+ <section>
+        <h2>1. Döviz Hesaplama</h2>
+        <label>Para Miktarı (TL):</label>
+        <input type="number" id="s1_tl"><br><br>
+        <label>Dolar Kuru (TL):</label>
+        <input type="number" id="s1_kur"><br><br>
+        <button onclick="calistir1()">Hesapla</button>
+        <p id="sonuc1"></p>
+    </section>
+    <hr>
+
+    <section>
+        <h2>2. KDV'li Fiyat Hesaplama</h2>
+        <label>Ürün Fiyatı (TL):</label>
+        <input type="number" id="s2_fiyat"><br><br>
+        <label>KDV Oranı (%):</label>
+        <input type="number" id="s2_kdv"><br><br>
+        <button onclick="calistir2()">Hesapla</button>
+        <p id="sonuc2"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>3. İndirimli Fiyat Hesaplama</h2>
+        <label>Ürün Fiyatı (TL):</label>
+        <input type="number" id="s3_fiyat"><br><br>
+        <label>İndirim Oranı (%):</label>
+        <input type="number" id="s3_indirim"><br><br>
+        <button onclick="calistir3()">Hesapla</button>
+        <p id="sonuc3"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>4. Yakıt Maliyeti Hesaplama</h2>
+        <label>Mesafe km:</label>
+        <input type="number" id="s4_mesafe"><br><br>
+        <label>100 km'de Tüketim (Litre):</label>
+        <input type="number" id="s4_tuketim"><br><br>
+        <label>Yakıt Fiyatı TL:</label>
+        <input type="number" id="s4_fiyat"><br><br>
+        <button onclick="calistir4()">Hesapla</button>
+        <p id="sonuc4"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>5. Elektrik Faturası Hesaplama</h2>
+        <label>Tüketim kWh:</label>
+        <input type="number" id="s5_kwh"><br><br>
+        <label>1 kWh Ücreti TL:</label>
+        <input type="number" id="s5_birim" step="0.01"><br><br>
+        <button onclick="calistir5()">Hesapla</button>
+        <p id="sonuc5"></p>
+    </section>
+    <hr>
+
+    <section>
+        <h2>6. Kargo Ücreti Hesaplama</h2>
+        <label>Sepet Tutarı :</label>
+        <input type="number" id="s6_sepet"><br><br>
+        <button onclick="calistir6()">Hesapla</button>
+        <p id="sonuc6"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>7. Otopark Ücreti Hesaplama</h2>
+        <label>Kalınan Süre (Saat):</label>
+        <input type="number" id="s7_saat"><br><br>
+        <button onclick="calistir7()">Hesapla</button>
+        <p id="sonuc7"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>8. İnternet Paketi Kullanım Kontrolü</h2>
+        <label>Aylık Paket :</label>
+        <input type="number" id="s8_paket"><br><br>
+        <label>Kullanılan İnternet :</label>
+        <input type="number" id="s8_kullanim"><br><br>
+        <button onclick="calistir8()">Kontrol Et</button>
+        <p id="sonuc8"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>9. Taksi Ücreti Hesaplama</h2>
+        <label>Gidilen Mesafe (km):</label>
+        <input type="number" id="s9_mesafe"><br><br>
+        <button onclick="calistir9()">Hesapla</button>
+        <p id="sonuc9"></p>
+    </section>
+    <hr>
+
+
+    <section>
+        <h2>10. Mini Uygulama - Restoran Hesap Paylaştırma</h2>
+        <label>Hesap Tutarı :</label>
+        <input type="number" id="s10_hesap"><br><br>
+        <label>Bahşiş Oranı (%):</label>
+        <input type="number" id="s10_bahsis"><br><br>
+        <label>Kişi Sayısı:</label>
+        <input type="number" id="s10_kisi"><br><br>
+        <button onclick="calistir10()">Paylaştır</button>
+        <p id="sonuc10"></p>
+    </section>
+
+    <script src="ödev.js"></script>
+
+</body>
+</html>
